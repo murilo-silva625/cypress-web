@@ -3,55 +3,55 @@ describe('template spec', () => {
     cy.visit('https://secmesp.org.br/')
   })
   
-  it.only('check tittle',  () => {
+  it('check tittle',  () => {
     cy.title().should('be.equal', 'SECMESP – Sindicato dos Empregados de Cooperativas Médicas no Estado de São Paulo')
   })
 
-  it('click asssembleias button', () =>{
+  it('click Asssembleias button', () =>{
     cy.contains('a', 'Assembleias').click()
 
-    cy.title().should('be.equal', 'Página não encontrada – SECMESP')
+    cy.title().should('be.equal', 'SECMESP | Login')
   })
 
-  it('click lives button', () => {
+  it('click Lives button', () => {
     cy.contains('a', 'Lives').click()
 
-    cy.title().should('be.equal', 'Página não encontrada – SECMESP')
+    cy.title().should('be.equal', 'lives – SECMESP')
   })
 
-  it('click associe-se button', () => {
+  it('click Associe-se button', () => {
     cy.contains('a', 'Associe-se').click()
 
-    cy.title().should('be.equal', 'Página não encontrada – SECMESP')
+    cy.title().should('be.equal', 'associe – SECMESP')
   })
 
-  it('click oposição button', () => {
-    cy.contains('a', 'Clique aqui para cancelar oposição').click()
+  it('click Oposição button', () => {
+    cy.contains('a', 'Oposição').click()
 
-    cy.title().should('be.equal', 'Página não encontrada – SECMESP')
+    cy.title().should('be.equal', 'PerOposi – SECMESP')
   })
 
-  it('click contribuições button', () => {
-    cy.contains('a', 'Clique aqui para cancelar oposição').click()
+  it('click Contribuições button', () => {
+    cy.contains('a', 'Contribuições').click()
 
-    cy.title().should('be.equal', 'Página não encontrada – SECMESP')
+    cy.title().should('be.equal', 'contribuicoes – SECMESP')
   })
 
-  it('click conquistas button', () => {
-    cy.contains('a', 'Clique aqui para cancelar oposição').click()
+  it('click Conquistas button', () => {
+    cy.contains('a', 'Conquistas').click()
 
-    cy.title().should('be.equal', 'Página não encontrada – SECMESP')
+    cy.title().should('be.equal', 'conquistas – SECMESP')
   })
 
-  it('click feeds button', () => {
-    cy.contains('a', 'Clique aqui para cancelar oposição').click()
+  it('click Feeds button', () => {
+    cy.contains('a', 'Feeds').click()
 
-    cy.title().should('be.equal', 'Página não encontrada – SECMESP')
+    cy.title().should('be.equal', 'naveia – SECMESP')
   })
 
-  it('click fale conosco+ button', () => {
-    cy.contains('a', 'Clique aqui para cancelar oposição').click()
+  it('click Fale Conosco button', () => {
+    cy.contains('a', 'Fale Conosco').click()
 
-    cy.title().should('be.equal', 'Página não encontrada – SECMESP')
+    cy.title().should('be.equal', 'Contato – SECMESP')
   })
 })
